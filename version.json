@@ -1,6 +1,6 @@
 {
-  "versionCode": 203,
-  "versionName": "2.9.203",
+  "versionCode": 204,
+  "versionName": "2.9.204",
   "downloadUrl": "https://github.com/linpeiming666-hash/tv-release/releases/download/v1.1.1/cloud-tv-native.apk",
-  "changelog": "港澳台：明珠台换成可用源（1080p/2.78x，画面已核对为 TVB Pearl）；删除全网关停、无任何可用源的 翡翠台/TVB1/台视新闻/TVB DRAMA。"
+  "changelog": "港澳台：明珠台换成可用源（1080p/2.78x，画面核对为 TVB Pearl），港澳台清理4个死台；影视剧场：删除 myTV SUPER剧集/黄金华剧台/中国电影频道（源全死）及 第一剧场/都市剧场（最快源仅0.32x~0.58x）；明星专场：新增甄子丹/周润发/吴京/洪金宝/王宝强/港片女神等明星电影轮播。4EVER两源已失效，无法加回。"
 }
