@@ -1,6 +1,6 @@
 {
-  "versionCode": 205,
-  "versionName": "2.9.205",
+  "versionCode": 206,
+  "versionName": "2.9.206",
   "downloadUrl": "https://github.com/linpeiming666-hash/tv-release/releases/download/v1.1.1/cloud-tv-native.apk",
-  "changelog": "潮汕频道：新增汕尾文化生活（1080p，0.95x 动态）；港澳台：新增凤凰资讯（720p，0.91x 动态）。4EVER两源仍因源站403无法加回。"
+  "changelog": "潮汕频道：移除汕尾文化生活。"
 }
