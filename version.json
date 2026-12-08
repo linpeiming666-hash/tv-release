@@ -1,6 +1,6 @@
 {
-  "versionCode": 213,
-  "versionName": "2.9.213",
+  "versionCode": 214,
+  "versionName": "2.9.214",
   "downloadUrl": "https://github.com/linpeiming666-hash/tv-release/releases/download/v1.1.1/cloud-tv-native.apk",
-  "changelog": "甘肃少儿 从「其他频道」移到「动漫频道」（实测2.03x，540p动态有声）。"
+  "changelog": "音乐频道：删除失效 Mezzo Live（源站已关），新增 AMC音乐/360TuneBox/30A Music/4 Music/70-80 TV（实测≥0.6x、动态有声）；源加入黑名单。"
 }
