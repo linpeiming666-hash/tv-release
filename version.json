@@ -1,6 +1,6 @@
 {
-  "versionCode": 211,
-  "versionName": "2.9.211",
+  "versionCode": 212,
+  "versionName": "2.9.212",
   "downloadUrl": "https://github.com/linpeiming666-hash/tv-release/releases/download/v1.1.1/cloud-tv-native.apk",
-  "changelog": "删除广告线路：东南卫视线路1、河南卫视线路1、湖北卫视线路1、江西卫视线路1、海南卫视（广告）；新增广告/垃圾源黑名单（blocked_sources.json）。"
+  "changelog": "删除浙江少儿；其唯一源加入广告/垃圾源黑名单。"
 }
