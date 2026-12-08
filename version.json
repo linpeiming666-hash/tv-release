@@ -1,6 +1,6 @@
 {
-  "versionCode": 212,
-  "versionName": "2.9.212",
+  "versionCode": 213,
+  "versionName": "2.9.213",
   "downloadUrl": "https://github.com/linpeiming666-hash/tv-release/releases/download/v1.1.1/cloud-tv-native.apk",
-  "changelog": "删除浙江少儿；其唯一源加入广告/垃圾源黑名单。"
+  "changelog": "甘肃少儿 从「其他频道」移到「动漫频道」（实测2.03x，540p动态有声）。"
 }
