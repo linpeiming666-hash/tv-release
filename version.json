@@ -1,6 +1,6 @@
 {
-  "versionCode": 208,
-  "versionName": "2.9.208",
+  "versionCode": 209,
+  "versionName": "2.9.209",
   "downloadUrl": "https://github.com/linpeiming666-hash/tv-release/releases/download/v1.1.1/cloud-tv-native.apk",
-  "changelog": "外国影视剧场：新增 海外悬疑大片/贺岁海外电影/好莱坞巅峰之作（实测≥0.6x，全彩有声）。"
+  "changelog": "明星专场：移除港片女神（播放不了）。"
 }
