@@ -1,6 +1,6 @@
 {
-  "versionCode": 216,
-  "versionName": "2.9.216",
+  "versionCode": 217,
+  "versionName": "2.9.217",
   "downloadUrl": "https://github.com/linpeiming666-hash/tv-release/releases/download/v1.1.1/cloud-tv-native.apk",
-  "changelog": "港澳台修复：凤凰资讯换 1080p 高速源（原源卡死），凤凰卫视加备源；新增频道：广东体育、世界地理、CGTN纪录、CETV-3、浙江教育。"
+  "changelog": "CCTV-1 全部失效源替换：换 3 条实测可用 1080p 源（4.73x / 2.47x / 0.9x，动态有声）。"
 }
