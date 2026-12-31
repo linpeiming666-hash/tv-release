@@ -1,6 +1,6 @@
 {
-  "versionCode": 217,
-  "versionName": "2.9.217",
+  "versionCode": 218,
+  "versionName": "2.9.218",
   "downloadUrl": "https://github.com/linpeiming666-hash/tv-release/releases/download/v1.1.1/cloud-tv-native.apk",
-  "changelog": "CCTV-1 全部失效源替换：换 3 条实测可用 1080p 源（4.73x / 2.47x / 0.9x，动态有声）。"
+  "changelog": "CCTV-1 更换更快线路：新增实测 1080p 秒开源（7.7x，台标核验为 CCTV-1 综合）及两条 1080p 备用源，解决卡顿；清理 7 个无法播放的频道：凤凰资讯、山东教育卫视、浙江教育、CETV-3、新疆2套、新疆3套、重庆新闻。"
 }
