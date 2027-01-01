@@ -1,6 +1,6 @@
 {
-  "versionCode": 240,
-  "versionName": "2.9.240",
+  "versionCode": 242,
+  "versionName": "2.9.242",
   "downloadUrl": "https://github.com/linpeiming666-hash/tv-release/releases/download/v1.1.1/cloud-tv-native.apk",
-  "changelog": "删除 CCTV怀旧剧场。保留：不能播放的频道全线路轮询+重载仍失败后自动移入末尾「不能播放的频道」并自动播放下一个正常频道；东方卫视4K、苏州4K置顶；整理后共 14 个分类、135 个频道、200 条线路。"
+  "changelog": "删除之江纪录、绍兴文化影视、世界地理。保留失败频道全线路轮询+重载仍失败后自动移入末尾「不能播放的频道」并自动播放下一个正常频道，以及东方卫视4K、苏州4K置顶。整理后共 14 个分类、132 个频道、197 条线路。"
 }
