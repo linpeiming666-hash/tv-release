@@ -1,6 +1,6 @@
 {
-  "versionCode": 218,
-  "versionName": "2.9.218",
+  "versionCode": 220,
+  "versionName": "2.9.220",
   "downloadUrl": "https://github.com/linpeiming666-hash/tv-release/releases/download/v1.1.1/cloud-tv-native.apk",
-  "changelog": "CCTV-1 更换更快线路：新增实测 1080p 秒开源（7.7x，台标核验为 CCTV-1 综合）及两条 1080p 备用源，解决卡顿；清理 7 个无法播放的频道：凤凰资讯、山东教育卫视、浙江教育、CETV-3、新疆2套、新疆3套、重庆新闻。"
+  "changelog": "机顶盒兼容修复：新增 MP2 音频软件解码，老机顶盒缺少 MP2 解码器时也能出声（自动解码优先系统硬解、缺失时自动软解兜底，软解档优先走软解）；修正「硬解/软解」选项含义；汕头综合、汕头经济生活修复老机顶盒 TLS 握手、服务器时间校正（防盒子断电后时钟偏差导致签名失效），并避免后台并发探测触发 429 限流导致能播的线路起播失败。"
 }
