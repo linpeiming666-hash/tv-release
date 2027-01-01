@@ -1,6 +1,6 @@
 {
-  "versionCode": 242,
-  "versionName": "2.9.242",
+  "versionCode": 244,
+  "versionName": "2.9.244",
   "downloadUrl": "https://github.com/linpeiming666-hash/tv-release/releases/download/v1.1.1/cloud-tv-native.apk",
-  "changelog": "删除之江纪录、绍兴文化影视、世界地理。保留失败频道全线路轮询+重载仍失败后自动移入末尾「不能播放的频道」并自动播放下一个正常频道，以及东方卫视4K、苏州4K置顶。整理后共 14 个分类、132 个频道、197 条线路。"
+  "changelog": "修复卡顿：线路探测改为拉 512KB 测持续速度（原来只测首包 64KB，会把「首包快、整片慢」的备用线路误记为快线路，导致下次起播卡顿）；升级后自动清掉旧版可能记错的线路记忆，全部回到第一条线路重新学习。频道清单不变：14 个分类、132 个频道、197 条线路。"
 }
