@@ -1,6 +1,6 @@
 {
-  "versionCode": 250,
-  "versionName": "2.9.250",
+  "versionCode": 252,
+  "versionName": "2.9.252",
   "downloadUrl": "https://github.com/linpeiming666-hash/tv-release/releases/download/v1.1.1/cloud-tv-native.apk",
-  "changelog": "取消「自动移入不能播放的频道」和自动跳台功能：频道所有线路失败时只提示错误、留在原处，不再自动跳到下一个频道，也不再把频道移入「不能播放的频道」分类（保留 248 的加大缓冲、探测错峰、网速浮层缓冲/重连诊断）。频道清单不变：15 个分类、139 个频道、204 条线路。"
+  "changelog": "卡顿频道换源（盒子到原共用源服务器路由慢，主线路换成官方 CDN）：浙江卫视主线路换浙江广电官方源、湖南卫视换腾讯 CDN 源（新增四川移动备用）、CCTV-13 换浙江广电官方源、吉林卫视换四川移动源、CCTV-1 把最快备选提到主线路。均为 PC 实测 6~370 Mbps。频道清单：15 个分类、139 个频道、205 条线路。"
 }
