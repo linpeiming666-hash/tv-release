@@ -1,6 +1,6 @@
 {
-  "versionCode": 222,
-  "versionName": "2.9.222",
+  "versionCode": 224,
+  "versionName": "2.9.224",
   "downloadUrl": "https://github.com/linpeiming666-hash/tv-release/releases/download/v1.1.1/cloud-tv-native.apk",
-  "changelog": "机顶盒兼容修复：自动/软解模式下 MP2/MP3 音频强制走内置 JLayer 软解，避开机顶盒自带但实际静音的假 MP2 解码器；修复 JLayer 软解跨帧复用导致输出全静音的问题；底部状态栏显示实际音频编码与解码器名，播放失败时固定显示错误码、底层原因与 TLS 初始化状态（自动重连期间不消失），方便定位；汕头两台继续加固：证书库兼容 Android 4.4 的 BKS 证书库与 PKIX 默认算法、逐证书解析、证书有效期校验兜底支持交叉签名根、时钟偏差容忍 100 年，并放慢 cls 线路重连间隔避免 429 限流。"
+  "changelog": "修复 MP2 软解沙沙声：JLayer 改为持续流式解码，保留多相合成滤波器等跨帧状态（不再逐帧重建解码器，音质与连续解码一致）；选台/收藏面板无操作后自动隐藏延时改为 10 秒；继续保留自动/软解模式下 MPEG 音频强制内置软解、底栏音频编码/解码器显示、播放失败原因固定显示以及汕头台 TLS 加固。"
 }
