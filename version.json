@@ -1,6 +1,6 @@
 {
-  "versionCode": 270,
-  "versionName": "2.9.270",
+  "versionCode": 272,
+  "versionName": "2.9.272",
   "downloadUrl": "https://github.com/linpeiming666-hash/tv-release/releases/download/v1.1.1/cloud-tv-native.apk",
-  "changelog": "音乐分类移除 3 个无法播放的 B 站源频道（凤凰传奇歌曲轮播、学习工作背景音乐、平潭海景音乐）。频道清单：13 个分类、149 个频道、227 条线路。"
+  "changelog": "修复更新下载在部分网络（如移动宽带）失败的问题：下载方式从多源竞速改为顺序兜底，GitHub 直连优先、失败依次走镜像，连接超时放宽到 15 秒。频道清单不变：13 个分类、149 个频道、227 条线路。"
 }
