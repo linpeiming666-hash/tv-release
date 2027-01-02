@@ -1,6 +1,6 @@
 {
-  "versionCode": 274,
-  "versionName": "2.9.274",
+  "versionCode": 276,
+  "versionName": "2.9.276",
   "downloadUrl": "https://github.com/linpeiming666-hash/tv-release/releases/download/v1.1.1/cloud-tv-native.apk",
-  "changelog": "港澳台清理：移除 4 个实测无法播放的频道——翡翠台（4K 线路为图片流 APP 无法解码，备份线路 404）、TVBS亚洲台（流已死亡）、台视新闻和东森美洲卫视（分片拉取超慢，移动网络不可用）。保留 8 个实测可播频道：明珠台、TVB Plus、TVB星河、ViuTV、港台电视31、港台电视32、HOY资讯台、凤凰卫视。频道清单：13 个分类、145 个频道、222 条线路。"
+  "changelog": "港澳台再次清理：TVB Plus、TVB星河、ViuTV 上游流已死亡（分片只剩几百字节占位），港台电视31/32、HOY资讯台分片拉取需 8~23 秒、移动网络无法观看，全部移除。港澳台现保留实测健康的明珠台（3 条线路）和凤凰卫视。频道清单：13 个分类、139 个频道、213 条线路。"
 }
